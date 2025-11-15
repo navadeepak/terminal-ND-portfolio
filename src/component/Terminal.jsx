@@ -51,6 +51,7 @@ function Terminal() {
             }}
             onKeyDown={handleKeyPress}
             className="text-white outline-none w-full"
+            placeholder="welcome, enter command to get details, --help use to help."
           />
         </label>
         <div>
