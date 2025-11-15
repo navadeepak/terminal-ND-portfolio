@@ -4,7 +4,7 @@ import Container from "./component/Container";
 
 function App() {
   return (
-    <div className="bg-[#252525] w-screen h-screen flex flex-col ">
+    <div className="bg-[#252525] w-screen h-screen flex flex-col">
       <Navbar />
       <Container/>
     </div>
