@@ -1,0 +1,13 @@
+{
+    "--help":"cd /home, cd /experience, cd /address, cd /contact, cd /email, cd /github, cd /linkedin, cd /tech, cd /tools. cd /education, --help",
+    "cd /home":"I’m a MERN stack developer with a strong focus on building clean, efficient, and scalable web applications. I work extensively with MongoDB, Express.js, React, and Node.js, and I enjoy creating well-structured full-stack projects that provide real value. My development style centers around clean MVC architecture, modular code, and reusable components that make applications easy to maintain and extend. Most of my work is done in Linux environments, where I’m comfortable using the terminal, managing packages, configuring tools, and setting up efficient workflows. Linux is a core part of how I develop, test, and deploy applications, and it helps me stay productive and organized. I enjoy turning ideas into functional products—whether it’s building dynamic forms, admin dashboards, or complete web applications. I take pride in writing clean code, improving performance, and solving problems in a practical way. I’m always learning and continuously improving my skills to become a stronger full-stack developer.",
+    "cd /experience":"Quantum Sharq Innovative Solutions — Vellore Full-Stack MERN Developer July 2024 – Present At Quantum Sharq Innovative Solutions, I work on developing full-stack applications using the MERN stack. My responsibilities include building responsive front-end interfaces with React, creating RESTful APIs using Node.js and Express.js, and managing data with MongoDB. I contribute to features like dynamic forms, dashboards, authentication workflows, reusable components, and scalable backend structures following clean MVC architecture. I focus on writing clean, maintainable code and ensuring smooth communication between frontend and backend systems. I work daily in a Linux environment, handling project setup, package management, terminal-based workflow, and version control to support efficient development and deployment.",
+    "cd /address":"Avudayarparai, Kodumudi, Erode - 638151 TamilNadu - India.",
+    "cd /contact":"+91 76038 57110",
+    "cd /email":"navadeepakaswin007@gmail.com",
+    "cd /github":"https://github.com/navadeepak",
+    "cd /linkedin":"https://www.linkedin.com/in/navadeepak-c-7b35741b6/",
+    "cd /tech":"HTML, CSS, JS, React js, Node js, Mongo DB, Express js, MySQL, Tailwind CSS, Linux.",
+    "cd /tools":"VS code, Git, GitHub, Vercel, VPS, Figma.",
+    "cd /education":"VSB Engineering College, karur 2020-2024."
+}
